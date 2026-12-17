@@ -1,0 +1,5 @@
+.local/
+.idea/
+.impeccable/
+*.iml
+.DS_Store
